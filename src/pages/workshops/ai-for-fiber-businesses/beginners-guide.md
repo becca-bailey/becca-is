@@ -34,7 +34,7 @@ A fluent answer can sound the same whether the numbers came from a calculation o
 
 ### Try it on paper
 
-Here are invented November sales for three colors of the same DK yarn. Each number is a count of skeins sold. You can also [download them as a spreadsheet file (CSV)](/workshops/ai-for-fiber-businesses/sample-sales-data.csv).
+Here are invented November sales for three colors of the same DK yarn. Each number is a count of skeins sold. You can also [download this table as a CSV file](/workshops/ai-for-fiber-businesses/sales-summary.csv).
 
 | Where you sold | Moss | Ember | Fog |
 | --- | ---: | ---: | ---: |

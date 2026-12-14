@@ -9,7 +9,7 @@ import { formatDate } from '@/lib/content';
 import { mailto, site } from '@/lib/site';
 import { fiberWorkshop } from '@/lib/workshops';
 
-const { title, subtitle, updated, guides, downloads } = fiberWorkshop;
+const { title, subtitle, updated, guides, downloads, companion } = fiberWorkshop;
 const guideList = [guides.beginners, guides.crawlers];
 ---
 
@@ -25,23 +25,38 @@ const guideList = [guides.beginners, guides.crawlers];
 
 	<section class="reveal editorial-prose mt-8 space-y-4 text-text-muted" aria-label="About this workshop">
 		<p>
-			I’m a software engineer, a former teacher, and a knitter. I’ve spent more than a decade building
-			software and helping people make sense of it, and a lot longer than that making things by hand.
-		</p>
-		<p>
-			This workshop is for people who run fiber businesses: dyers, designers, spinners, shop owners and
-			teachers. You don’t need to have used an AI tool before, and you don’t need to decide whether you
-			like them. The goal is to understand what these tools are actually doing, so you can ask good
-			questions about them, decide where they might be useful, and decide where you’d rather draw the
-			line.
+			This workshop gives fiber business owners a technical introduction to AI, so they can make more
+			informed decisions about when and how to use it, and understand what its real impacts might be on the
+			industry. It covers the basics of agentic AI and some practical examples of how AI tools can help run
+			a small business. It also looks at creative identity and the ethical concerns around AI, along with
+			ways to limit collection for model training while keeping your work searchable.
 		</p>
 		<p>
 			Everything here is free to read, print and share. No sign-up required.
 		</p>
 	</section>
 
+	<section
+		class="reveal mt-10 rounded-md border border-border bg-surface-accent/30 p-6 shadow-soft md:p-8"
+		aria-labelledby="materials-heading"
+	>
+		<h2 id="materials-heading" class="mb-3">Workshop materials</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Everything from the workshop in one place: background on AI, creative work and consent, protecting your
+			patterns online, two hands-on examples and a decision worksheet.
+		</p>
+		<div class="flex flex-wrap items-center gap-x-6 gap-y-3">
+			<Button href={companion.href}>Read the workshop companion</Button>
+			<a href={companion.pdf} class="font-sans text-sm">Printable companion (PDF)</a>
+			<a href={downloads.salesData} class="font-sans text-sm">Sample sales data (CSV)</a>
+		</div>
+	</section>
+
 	<section class="reveal mt-12" aria-labelledby="guides-heading">
-		<h2 id="guides-heading" class="mb-6">Workshop guides</h2>
+		<h2 id="guides-heading" class="mb-2">Individual guides</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Two parts of the companion as shorter, standalone handouts.
+		</p>
 		<ul class="grid list-none gap-6 p-0 sm:grid-cols-2">
 			{
 				guideList.map((guide) => (
@@ -66,23 +81,6 @@ const guideList = [guides.beginners, guides.crawlers];
 		</ul>
 	</section>
 
-	<section class="reveal mt-12 max-w-prose" aria-labelledby="materials-heading">
-		<h2 id="materials-heading" class="mb-4">Workshop materials</h2>
-		<ul class="list-disc space-y-2 pl-6 text-text-muted">
-			<li>
-				<a href={downloads.salesData}>Sample sales data (CSV)</a>: the invented November sales from the
-				beginner’s guide, ready to open in a spreadsheet or paste into a chatbot.
-			</li>
-			{
-				guideList.map((guide) => (
-					<li>
-						<a href={guide.pdf}>{guide.title} (PDF)</a>
-					</li>
-				))
-			}
-		</ul>
-	</section>
-
 	<YarnDivider />
 
 	<section
@@ -92,12 +90,12 @@ const guideList = [guides.beginners, guides.crawlers];
 		<div class="editorial-prose space-y-4 text-text-muted">
 			<h2 id="presenter-heading" class="text-text">About the presenter</h2>
 			<p>
-				Becca Bailey is a software engineer and engineering leader in Seattle. She taught music and art to
-				elementary students before moving into software, and has since maintained a widely used open source
-				data visualization library, led engineering teams, and spoken at conferences about building software
-				people can understand. She writes about work, creativity and technology in
-				<a href={site.newsletterUrl}>Performance Anxiety</a>, including research on what twenty years of
-				Ravelry says about independent knitting design.
+				Becca Bailey is a software engineer and writer whose research explores the economics of independent
+				knitting design. She brings a decade of experience in software development and engineering
+				leadership, along with a background in teaching. Through her newsletter,
+				<a href={site.newsletterUrl}>Performance Anxiety</a>, she examines how technology and economic systems
+				shape creative work. Her research using twenty years of Ravelry data was recently featured in a
+				<a href={site.links.cultureStudyInterview}>conversation with Anne Helen Petersen for Culture Study</a>.
 			</p>
 			<p>
 				<a href="/about">More about me</a> · <a href={site.newsletterUrl}>Subscribe to the newsletter</a>

@@ -7,8 +7,16 @@ export const fiberWorkshop = {
 	href: base,
 	/** Bump when any of the materials change. */
 	updated: new Date('2026-12-14'),
+	companion: {
+		title: 'Workshop companion',
+		href: `${base}/companion`,
+		pdf: `${base}/workshop-companion.pdf`,
+	},
 	downloads: {
-		salesData: `${base}/sample-sales-data.csv`,
+		/** The 32-row invented November sales file the companion's exercise uses. */
+		salesData: `${base}/november-sales.csv`,
+		/** The three-row summary table from the guides. */
+		salesSummary: `${base}/sales-summary.csv`,
 	},
 	guides: {
 		beginners: {
