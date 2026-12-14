@@ -6,7 +6,7 @@ import RevealScript from '../../../components/RevealScript.astro';
 import YarnDivider from '../../../components/YarnDivider.astro';
 import headshot from '../../../assets/headshot-cropped.jpg';
 import { formatDate } from '@/lib/content';
-import { mailto, site } from '@/lib/site';
+import { site, speakingInquiry } from '@/lib/site';
 import { fiberWorkshop } from '@/lib/workshops';
 
 const { title, subtitle, updated, guides, downloads, companion } = fiberWorkshop;
@@ -81,6 +81,41 @@ const guideList = [guides.beginners, guides.crawlers];
 		</ul>
 	</section>
 
+	<section class="reveal mt-12 max-w-prose" aria-labelledby="organizers-heading">
+		<h2 id="organizers-heading" class="mb-4">For organizers</h2>
+		<dl class="space-y-4 text-text-muted">
+			<div>
+				<dt class="font-sans font-medium text-text">Who it’s for</dt>
+				<dd class="m-0">
+					Dyers, designers, spinners, shop owners and teachers. No technical background or AI account
+					needed.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-sans font-medium text-text">Format</dt>
+				<dd class="m-0">
+					About 90 minutes, in person or online. It can be shortened to a 60-minute talk or extended to
+					a half day with more hands-on time.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-sans font-medium text-text">Attendees leave with</dt>
+				<dd class="m-0">
+					<ul class="mt-1 list-disc space-y-1 pl-6">
+						<li>A plain-language understanding of chatbots, models and AI agents</li>
+						<li>A habit of checking an AI answer against the records it used</li>
+						<li>Clear steps for keeping their patterns searchable while opting out of training crawlers</li>
+						<li>A decision worksheet for one small, low-risk experiment in their own business</li>
+					</ul>
+				</dd>
+			</div>
+		</dl>
+		<p class="mt-6 font-sans text-sm">
+			<a href="/speaker-kit">Speaker kit: bios, photos and other topics</a>
+			<span aria-hidden="true">&rarr;</span>
+		</p>
+	</section>
+
 	<YarnDivider />
 
 	<section
@@ -119,7 +154,7 @@ const guideList = [guides.beginners, guides.crawlers];
 			Interested in bringing this workshop to your guild, festival, or creative business community? I’d
 			love to hear from you.
 		</p>
-		<Button href={mailto()}>Get in touch</Button>
+		<Button href={speakingInquiry()}>Get in touch</Button>
 	</section>
 
 	<RevealScript />

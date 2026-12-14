@@ -1,0 +1,236 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import Button from '../components/Button.astro';
+import RevealScript from '../components/RevealScript.astro';
+import YarnDivider from '../components/YarnDivider.astro';
+import headshot from '../assets/headshot.jpg';
+import headshotSquare from '../assets/headshot-cropped.jpg';
+import { fiberWorkshop } from '@/lib/workshops';
+import { site, speakingInquiry } from '@/lib/site';
+
+const description =
+	'Workshops and talks by Becca Bailey for guilds, fiber festivals, creative business communities and tech conferences: topics, formats, bios and photos.';
+
+const topics = [
+	{
+		label: 'Workshop · 90 minutes',
+		title: fiberWorkshop.title,
+		href: fiberWorkshop.href,
+		linkLabel: 'See the workshop materials',
+		body: 'A technical introduction to AI for fiber business owners: what these tools actually do, practical ways they can help run a small business, creative identity and the ethical concerns around AI, and how to limit collection for model training while keeping your work searchable. Hands-on and paper-based, so attendees don’t need an AI account.',
+		audience: 'Dyers, designers, spinners, shop owners and teachers. No technical background needed.',
+	},
+	{
+		label: 'Workshop or talk',
+		title: 'Tech for creative small businesses',
+		href: '/working',
+		linkLabel: 'How I help small businesses',
+		body: 'A practical session on the everyday technology behind a creative small business: online stores, domains, connecting business tools, and how to tell when a problem needs a setting, a template or a person.',
+		audience: 'Makers, artists and independent shop owners.',
+	},
+	{
+		label: 'Conference talk',
+		title: 'Software, data visualization and engineering teams',
+		href: '/speaking-and-writing',
+		linkLabel: 'Past talks and slides',
+		body: 'Talks on data visualization, design systems, React and the people side of engineering teams, drawn from a decade of building software, maintaining open source and leading teams.',
+		audience: 'Developer conferences and meetups.',
+	},
+];
+
+const pastEvents = [
+	{ name: 'React Conf', detail: 'Las Vegas, 2019', href: 'https://www.youtube.com/watch?v=wUMMUyQtMSg', linkLabel: 'Watch' },
+	{ name: 'Fullstack JS London', detail: '2019' },
+	{ name: 'Reactathon', detail: '2020' },
+	{ name: 'DevReach', detail: 'Boston, 2022' },
+	{ name: 'Seattle Design Systems', detail: '2024' },
+	{ name: 'Chicago JS Camp and RVA JavaScript', detail: '2018', href: 'https://www.youtube.com/watch?v=gD88CtfzkWQ', linkLabel: 'Watch' },
+	{ name: 'Fiber Business Collective', detail: '2026' },
+];
+
+const bios = [
+	{
+		id: 'bio-short',
+		title: 'One line',
+		text: 'Becca Bailey is a software engineer and writer whose research explores the economics of independent knitting design.',
+	},
+	{
+		id: 'bio-standard',
+		title: 'Standard bio',
+		text: 'Becca Bailey is a software engineer and writer whose research explores the economics of independent knitting design. She brings a decade of experience in software development and engineering leadership, along with a background in teaching. Through her newsletter, Performance Anxiety, she examines how technology and economic systems shape creative work. Her research using twenty years of Ravelry data was recently featured in a conversation with Anne Helen Petersen for Culture Study.',
+	},
+	{
+		id: 'bio-long',
+		title: 'Longer bio',
+		text: 'Becca Bailey is a software engineer and writer whose research explores the economics of independent knitting design. Before moving into software, she taught music and art to elementary students in Chicago and Quetzaltenango, Guatemala. She brings a decade of experience in software development and engineering leadership, and has spoken at React Conf, Fullstack JS London, Reactathon and DevReach. Through her newsletter, Performance Anxiety, she examines how technology and economic systems shape creative work. Her research using twenty years of Ravelry data was recently featured in a conversation with Anne Helen Petersen for Culture Study.',
+	},
+];
+---
+
+<Layout title="Speaker kit — Becca Bailey" description={description}>
+	<header class="max-w-prose">
+		<p class="mb-3 font-sans text-sm font-medium tracking-wide text-text-muted uppercase">For organizers</p>
+		<h1 class="mb-4 text-balance">Speaker kit</h1>
+		<p class="font-sans text-lg font-medium leading-relaxed text-text md:text-xl">
+			Workshops and talks for guilds, fiber festivals, creative business communities and tech
+			conferences.
+		</p>
+	</header>
+
+	<section class="reveal editorial-prose mt-6 space-y-4 text-text-muted" aria-label="Introduction">
+		<p>
+			I’m a software engineer, a former teacher, and a maker. I help people understand the technology
+			that shapes their work, in plain language and without hype. Everything you need to plan a session
+			is on this page: topics, formats, bios and photos.
+		</p>
+		<div class="flex flex-wrap items-center gap-x-6 gap-y-3 pt-2">
+			<Button href={speakingInquiry()}>Invite me to speak</Button>
+			<a href="#bios" class="font-sans text-sm">Bios and photos</a>
+		</div>
+	</section>
+
+	<section class="reveal mt-14" aria-labelledby="topics-heading">
+		<h2 id="topics-heading" class="mb-6">Topics</h2>
+		<ul class="grid list-none gap-6 p-0 md:grid-cols-3">
+			{
+				topics.map((topic) => (
+					<li class="flex flex-col rounded-md border border-border bg-surface-accent/15 p-6">
+						<p class="mb-2 font-sans text-xs font-medium tracking-wide text-text-muted uppercase">
+							{topic.label}
+						</p>
+						<h3 class="mb-3 text-xl md:text-2xl">{topic.title}</h3>
+						<p class="mb-3 text-base text-text-muted">{topic.body}</p>
+						<p class="mb-6 font-sans text-sm text-text-muted">
+							<span class="font-medium text-text">For:</span> {topic.audience}
+						</p>
+						<a href={topic.href} class="mt-auto font-sans text-sm">
+							{topic.linkLabel} <span aria-hidden="true">&rarr;</span>
+						</a>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<section class="reveal mt-14 grid gap-10 md:grid-cols-2" aria-label="Formats and past events">
+		<div>
+			<h2 id="formats-heading" class="mb-4">Formats</h2>
+			<ul class="list-disc space-y-2 pl-6 text-text-muted">
+				<li>In person or online.</li>
+				<li>
+					The AI workshop runs about 90 minutes. It can be shortened to a 60-minute talk or extended
+					to a half day with more hands-on time.
+				</li>
+				<li>Talks can be tailored to your audience and schedule.</li>
+				<li>
+					Workshop materials are free for attendees to read, print and share, before and after the
+					session.
+				</li>
+			</ul>
+		</div>
+		<div>
+			<h2 id="events-heading" class="mb-4">Selected events</h2>
+			<ul class="space-y-2 pl-0">
+				{
+					pastEvents.map((event) => (
+						<li class="list-none font-sans text-base">
+							<span class="font-medium text-text">{event.name}</span>
+							<span class="text-text-muted"> · {event.detail}</span>
+							{event.href && (
+								<>
+									{' · '}
+									<a href={event.href}>{event.linkLabel}</a>
+								</>
+							)}
+						</li>
+					))
+				}
+			</ul>
+			<p class="mt-4 font-sans text-sm text-text-muted">
+				Plus guest appearances on React Podcast and React Round Up.
+				<a href="/speaking-and-writing">See everything</a>.
+			</p>
+		</div>
+	</section>
+
+	<YarnDivider />
+
+	<section id="bios" class="reveal" aria-labelledby="bios-heading">
+		<h2 id="bios-heading" class="mb-2">Bios and photos</h2>
+		<p class="mb-8 max-w-prose text-text-muted">Use whichever fits your program. No need to ask first.</p>
+
+		<div class="grid gap-10 md:grid-cols-[minmax(0,1fr)_260px] md:gap-12">
+			<div class="space-y-6">
+				{
+					bios.map((bio) => (
+						<div class="rounded-md border border-border bg-background p-5">
+							<div class="mb-3 flex items-center justify-between gap-4">
+								<h3 class="mb-0 text-lg md:text-xl">{bio.title}</h3>
+								<button
+									type="button"
+									class="rounded-md border border-border-strong/40 px-3 py-1 font-sans text-sm text-text transition-colors hover:bg-surface-accent/40"
+									data-copy-target={bio.id}
+								>
+									Copy
+								</button>
+							</div>
+							<p id={bio.id} class="mb-0 text-base text-text-muted">
+								{bio.text}
+							</p>
+						</div>
+					))
+				}
+			</div>
+
+			<div class="space-y-6">
+				<figure class="m-0">
+					<Image
+						src={headshot}
+						alt="Becca Bailey"
+						class="w-full rounded-md object-cover shadow-soft"
+						width={520}
+					/>
+					<figcaption class="mt-2 font-sans text-sm">
+						<a href="/speaker-kit/becca-bailey-headshot.jpg" download>Download portrait (JPG)</a>
+					</figcaption>
+				</figure>
+				<figure class="m-0">
+					<Image
+						src={headshotSquare}
+						alt="Becca Bailey, square crop"
+						class="w-40 rounded-md object-cover shadow-soft"
+						width={320}
+					/>
+					<figcaption class="mt-2 font-sans text-sm">
+						<a href="/speaker-kit/becca-bailey-headshot-square.jpg" download>Download square (JPG)</a>
+					</figcaption>
+				</figure>
+			</div>
+		</div>
+	</section>
+
+	<section
+		class="reveal mt-14 rounded-md border border-border bg-surface-accent/30 p-8 shadow-soft"
+		aria-labelledby="invite-heading"
+	>
+		<h2 id="invite-heading" class="mb-3">Invite me to speak</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Tell me about your event, your audience and the date you have in mind, and I’ll get back to you.
+		</p>
+		<Button href={speakingInquiry()}>Email {site.email}</Button>
+	</section>
+
+	<RevealScript />
+	<script is:inline>
+		document.querySelectorAll('[data-copy-target]').forEach((button) => {
+			button.addEventListener('click', async () => {
+				const text = document.getElementById(button.dataset.copyTarget)?.textContent?.trim();
+				if (!text || !navigator.clipboard) return;
+				await navigator.clipboard.writeText(text);
+				button.textContent = 'Copied';
+				setTimeout(() => (button.textContent = 'Copy'), 2000);
+			});
+		});
+	</script>
+</Layout>

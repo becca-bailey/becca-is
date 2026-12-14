@@ -7,7 +7,7 @@ export const site = {
   url: "https://becca.is",
   /** Hero and about page tagline; also the about page meta description. */
   tagline:
-    "I'm a software engineer, engineering leader, writer, and researcher. I use data, stories, and reporting to understand communities and the people inside them.",
+    "I'm a software engineer, writer, researcher, and educator. I use data, stories, and reporting to understand communities and the people inside them.",
   /** Cal.com event links for /working. */
   booking: {
     discoveryCall: "https://cal.com/rebecca-bailey-xevm5o/20min",
@@ -29,7 +29,7 @@ export const site = {
   writingTagline,
   writingDescription: `${writingTagline} You can find more of my writing on Performance Anxiety.`,
   speakingAndWritingIntro:
-    "Talks, podcast conversations, and technical writing about software development and engineering teams.",
+    "Talks, workshops, podcast conversations, and technical writing about software, teams, and technology in creative work.",
   newsletterUrl:
     "https://beccabailey.substack.com/?utm_source=becca.is&utm_campaign=homepage",
   newsletterCta: "Subscribe on Substack",
@@ -42,6 +42,10 @@ export const site = {
   contactTechHelpCta: "See how we can work together",
 } as const;
 
-export function mailto(email: string = site.email) {
-  return `mailto:${email}`;
+export function mailto(email: string = site.email, subject?: string) {
+  const query = subject ? `?subject=${encodeURIComponent(subject)}` : "";
+  return `mailto:${email}${query}`;
 }
+
+/** Email link for speaking and workshop invitations. */
+export const speakingInquiry = () => mailto(site.email, "Speaking inquiry");
