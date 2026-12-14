@@ -1,0 +1,33 @@
+Month,Channel,Product,Units,Unit price USD,Discount USD,Refund USD,Reported net USD,Event or web week,Format,Sold out before close
+November,Market,Fog DK,10,28,0,0,280,Cedar Hall,Craft fair,Yes
+November,Market,Moss DK,7,28,28,28,140,Cedar Hall,Craft fair,No
+November,Market,Ember DK,5,28,14,0,126,Cedar Hall,Craft fair,No
+November,Market,Stitch markers,19,8,0,0,152,Cedar Hall,Craft fair,No
+November,Online,Moss DK,14,28,0,0,392,Web 1,Online,N/A
+November,Online,Stitch markers,2,8,0,0,16,Web 1,Online,N/A
+November,Online,Fog DK,4,28,28,0,84,Web 1,Online,N/A
+November,Online,Ember DK,3,28,0,0,84,Web 1,Online,N/A
+November,Market,Stitch markers,28,8,0,0,224,Wool Weekend,Fiber festival,No
+November,Market,Ember DK,32,28,84,28,784,Wool Weekend,Fiber festival,No
+November,Market,Moss DK,9,28,0,0,252,Wool Weekend,Fiber festival,No
+November,Market,Fog DK,11,28,0,0,308,Wool Weekend,Fiber festival,No
+November,Online,Ember DK,5,28,14,28,98,Web 2,Online,N/A
+November,Online,Moss DK,19,28,14,0,518,Web 2,Online,N/A
+November,Online,Stitch markers,4,8,8,0,24,Web 2,Online,N/A
+November,Online,Fog DK,7,28,0,0,196,Web 2,Online,N/A
+November,Market,Stitch markers,22,8,8,0,168,Lake Street,Craft fair,No
+November,Market,Ember DK,4,28,14,0,98,Lake Street,Craft fair,No
+November,Market,Moss DK,6,28,0,0,168,Lake Street,Craft fair,No
+November,Market,Fog DK,12,28,0,0,336,Lake Street,Craft fair,Yes
+November,Online,Ember DK,7,28,0,0,196,Web 3,Online,N/A
+November,Online,Moss DK,11,28,0,28,280,Web 3,Online,N/A
+November,Online,Stitch markers,7,8,0,0,56,Web 3,Online,N/A
+November,Online,Fog DK,3,28,0,0,84,Web 3,Online,N/A
+November,Market,Ember DK,6,28,28,0,140,Union Hall,Craft fair,No
+November,Market,Fog DK,9,28,0,0,252,Union Hall,Craft fair,No
+November,Market,Moss DK,8,28,28,0,196,Union Hall,Craft fair,No
+November,Market,Stitch markers,17,8,0,0,136,Union Hall,Craft fair,No
+November,Online,Fog DK,5,28,0,0,140,Web 4,Online,N/A
+November,Online,Stitch markers,3,8,0,0,24,Web 4,Online,N/A
+November,Online,Moss DK,16,28,28,0,420,Web 4,Online,N/A
+November,Online,Ember DK,4,28,0,0,112,Web 4,Online,N/A
