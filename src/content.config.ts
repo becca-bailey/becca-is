@@ -81,7 +81,7 @@ const technicalResource = z.object({
 	label: z.string(),
 });
 
-const technicalType = z.enum(['blog', 'talk', 'podcast']);
+const technicalType = z.enum(['blog', 'talk', 'podcast', 'workshop']);
 
 const technical = defineCollection({
 	loader: glob({
@@ -98,6 +98,8 @@ const technical = defineCollection({
 				summary: z.string(),
 				description: z.string().optional(),
 				externalUrl: z.url().optional(),
+				/** A page on this site the entry opens instead of its own detail page, e.g. a workshop's resource page. */
+				href: z.string().startsWith('/').optional(),
 				recordingUrl: z.url().optional(),
 				resources: z.array(technicalResource).optional().default([]),
 				thumbnail: image().optional(),

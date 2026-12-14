@@ -11,12 +11,13 @@ import {
 	getTechnicalPreviewCaption,
 	resolveRelatedTechnical,
 	technicalIndexUrl,
-	technicalUrl,
+	technicalEntryUrl,
 	getPublishedTechnical,
 } from '@/lib/content';
 
 export async function getStaticPaths() {
-	const entries = await getPublishedTechnical();
+	// Entries with their own page on the site (href) don't get a detail page.
+	const entries = (await getPublishedTechnical()).filter((entry) => !entry.data.href);
 	return entries.map((entry) => ({
 		params: { slug: entry.id },
 		props: { entry },
@@ -106,7 +107,7 @@ const pageTitle = `${title} — Speaking & Technical Writing — Becca Bailey`;
 						{related.map((item) => (
 							<li>
 								<a
-									href={technicalUrl(item.id)}
+									href={technicalEntryUrl(item)}
 									class="font-sans text-text no-underline underline-offset-4 transition-colors hover:text-text-hover hover:underline"
 								>
 									{item.data.title}

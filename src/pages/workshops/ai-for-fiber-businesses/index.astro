@@ -1,0 +1,150 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../../../layouts/Layout.astro';
+import Button from '../../../components/Button.astro';
+import RevealScript from '../../../components/RevealScript.astro';
+import YarnDivider from '../../../components/YarnDivider.astro';
+import headshot from '../../../assets/headshot-cropped.jpg';
+import { formatDate } from '@/lib/content';
+import { site, speakingInquiry } from '@/lib/site';
+import { fiberWorkshop } from '@/lib/workshops';
+
+const { title, subtitle, updated, guides, downloads, companion } = fiberWorkshop;
+const guideList = [guides.beginners, guides.crawlers];
+---
+
+<Layout title={`${title} — Becca Bailey`} description={subtitle}>
+	<header class="max-w-prose">
+		<p class="mb-3 font-sans text-sm font-medium tracking-wide text-text-muted uppercase">Workshop</p>
+		<h1 class="mb-4 text-balance">{title}</h1>
+		<p class="font-sans text-lg font-medium leading-relaxed text-text md:text-xl">{subtitle}</p>
+		<p class="mt-3 font-sans text-sm text-text-muted">
+			Last updated <time datetime={updated.toISOString().slice(0, 10)}>{formatDate(updated)}</time>
+		</p>
+	</header>
+
+	<section class="reveal editorial-prose mt-8 space-y-4 text-text-muted" aria-label="About this workshop">
+		<p>
+			A technical introduction to AI for fiber business owners: the basics of agentic AI, practical uses
+			for a small business, the ethical questions it raises for creative work, and how to stay searchable
+			while limiting collection for model training.
+		</p>
+	</section>
+
+	<section
+		class="reveal mt-10 rounded-md border border-border bg-surface-accent/30 p-6 shadow-soft md:p-8"
+		aria-labelledby="materials-heading"
+	>
+		<h2 id="materials-heading" class="mb-3">Workshop materials</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Understanding AI, creative work and consent, protecting your patterns online, two hands-on examples
+			and a decision worksheet.
+		</p>
+		<div class="flex flex-wrap items-center gap-x-6 gap-y-3">
+			<Button href={companion.href}>Read the workshop companion</Button>
+			<a href={companion.pdf} class="font-sans text-sm">Printable companion (PDF)</a>
+			<a href={downloads.salesData} class="font-sans text-sm">Sample sales data (CSV)</a>
+		</div>
+	</section>
+
+	<section class="reveal mt-12" aria-labelledby="guides-heading">
+		<h2 id="guides-heading" class="mb-2">Individual guides</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Shorter handouts drawn from the companion.
+		</p>
+		<ul class="grid list-none gap-6 p-0 sm:grid-cols-2">
+			{
+				guideList.map((guide) => (
+					<li class="flex flex-col rounded-md border border-border bg-surface-accent/15 p-6">
+						<h3 class="mb-3 text-xl md:text-2xl">
+							<a href={guide.href} class="text-text no-underline hover:underline">
+								{guide.title}
+							</a>
+						</h3>
+						<p class="mb-6 text-base text-text-muted">{guide.summary}</p>
+						<div class="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3">
+							<Button href={guide.href} size="sm">
+								Read online
+							</Button>
+							<a href={guide.pdf} class="font-sans text-sm">
+								Download PDF
+							</a>
+						</div>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<section class="reveal mt-12 max-w-prose" aria-labelledby="organizers-heading">
+		<h2 id="organizers-heading" class="mb-4">For organizers</h2>
+		<dl class="space-y-4 text-text-muted">
+			<div>
+				<dt class="font-sans font-medium text-text">Who it’s for</dt>
+				<dd class="m-0">
+					Dyers, designers, spinners, shop owners and teachers. No technical background needed.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-sans font-medium text-text">Format</dt>
+				<dd class="m-0">
+					90 minutes, in person or online. Can be shortened to 60 minutes or extended to a half day.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-sans font-medium text-text">Attendees leave with</dt>
+				<dd class="m-0">
+					<ul class="mt-1 list-disc space-y-1 pl-6">
+						<li>A working understanding of chatbots, models and agents</li>
+						<li>A way to check an AI answer against the data it used</li>
+						<li>Steps to stay searchable while opting out of training crawlers</li>
+						<li>A worksheet for one small experiment in their business</li>
+					</ul>
+				</dd>
+			</div>
+		</dl>
+	</section>
+
+	<YarnDivider />
+
+	<section
+		class="reveal grid gap-8 md:grid-cols-[minmax(0,1fr)_200px] md:items-start md:gap-10"
+		aria-labelledby="presenter-heading"
+	>
+		<div class="editorial-prose space-y-4 text-text-muted">
+			<h2 id="presenter-heading" class="text-text">About the presenter</h2>
+			<p>
+				Becca Bailey is a software engineer and writer whose research explores the economics of independent
+				knitting design. She brings a decade of experience in software development and engineering
+				leadership, along with a background in teaching. Through her newsletter,
+				<a href={site.newsletterUrl}>Performance Anxiety</a>, she examines how technology and economic systems
+				shape creative work. Her research using twenty years of Ravelry data was recently featured in a
+				<a href={site.links.cultureStudyInterview}>conversation with Anne Helen Petersen for Culture Study</a>.
+			</p>
+			<p>
+				<a href="/about">More about me</a> · <a href={site.newsletterUrl}>Subscribe to the newsletter</a>
+			</p>
+		</div>
+		<Image
+			src={headshot}
+			alt="Becca Bailey"
+			class="w-40 justify-self-start rounded-md object-cover shadow-soft md:w-full md:justify-self-end"
+			width={400}
+		/>
+	</section>
+
+	<section
+		id="contact"
+		class="reveal mt-12 rounded-md border border-border bg-surface-accent/30 p-8 shadow-soft"
+		aria-labelledby="invite-heading"
+	>
+		<h2 id="invite-heading" class="mb-3">Bring this workshop to your community</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Interested in hosting it for your guild, festival or creative business community? I’d love to hear
+			from you.
+		</p>
+		<Button href={speakingInquiry()}>Get in touch</Button>
+	</section>
+
+	<RevealScript />
+</Layout>

@@ -68,6 +68,7 @@
 	--color-heart: var(--palette-pink);
 	--color-heart-outline: var(--palette-pink-deep);
 	--color-category-podcast: var(--palette-pink);
+	--color-category-workshop: var(--palette-gold);
 
 	--font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 	--font-serif: "Lora", ui-serif, Georgia, serif;
@@ -496,6 +497,14 @@ main:focus {
 	);
 }
 
+.technical-placeholder-thumb--workshop {
+	background: linear-gradient(
+		145deg,
+		color-mix(in srgb, var(--color-category-workshop) 30%, var(--color-background)) 0%,
+		var(--color-background) 72%
+	);
+}
+
 .technical-placeholder-thumb-type {
 	@apply self-start rounded-sm border border-border/80 bg-background/70 px-2 py-0.5 font-sans text-xs font-medium text-text-muted;
 }
@@ -563,4 +572,27 @@ main:focus {
 	.resume-prose hr {
 		border-color: #ccc;
 	}
+}
+
+/* Workshop guides: tables and prompts readers copy into a chatbot */
+.workshop-prose table {
+	@apply my-6 block w-full overflow-x-auto border-collapse font-sans text-sm md:table md:text-base;
+}
+
+.workshop-prose th,
+.workshop-prose td {
+	@apply border border-border px-3 py-2 text-left align-top;
+}
+
+.workshop-prose th {
+	@apply bg-surface-accent/30 font-medium;
+}
+
+.workshop-prose td[align='right'],
+.workshop-prose th[align='right'] {
+	@apply text-right tabular-nums;
+}
+
+.workshop-prose blockquote {
+	@apply rounded-r-md bg-voice/10 py-3 pr-4 not-italic text-text;
 }

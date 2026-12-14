@@ -1,6 +1,6 @@
 ---
 import Card from '../Card.astro';
-import { getTechnicalCardMeta, technicalUrl, truncateExcerpt, type TechnicalEntry } from '@/lib/content';
+import { getTechnicalCardMeta, technicalEntryUrl, truncateExcerpt, type TechnicalEntry } from '@/lib/content';
 import TechnicalPlaceholderThumb from './TechnicalPlaceholderThumb.astro';
 
 interface Props {
@@ -11,7 +11,7 @@ interface Props {
 
 const { entry, variant = 'default' } = Astro.props;
 const { title, summary, pubDate, thumbnail, venue, host, type } = entry.data;
-const href = technicalUrl(entry.id);
+const href = technicalEntryUrl(entry);
 const showMedia = variant !== 'compact';
 ---
 
