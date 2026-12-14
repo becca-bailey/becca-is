@@ -131,6 +131,11 @@ export function technicalUrl(slug: string) {
 	return `/speaking-and-writing/${slug}`;
 }
 
+/** Where an entry's card and timeline links go: its own page on this site if it has one, else its detail page. */
+export function technicalEntryUrl(entry: TechnicalEntry) {
+	return entry.data.href ?? technicalUrl(entry.id);
+}
+
 export function technicalIndexUrl() {
 	return '/speaking-and-writing';
 }
@@ -151,6 +156,8 @@ export function technicalTypeLabel(type: TechnicalType) {
 			return 'Talk';
 		case 'podcast':
 			return 'Podcast';
+		case 'workshop':
+			return 'Workshop';
 	}
 }
 

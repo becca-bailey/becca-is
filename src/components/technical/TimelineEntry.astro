@@ -4,7 +4,7 @@ import {
 	formatDate,
 	getTechnicalMeta,
 	getTechnicalPreviewAlt,
-	technicalUrl,
+	technicalEntryUrl,
 	truncateExcerpt,
 	type TechnicalEntry,
 } from '@/lib/content';
@@ -17,7 +17,7 @@ interface Props {
 
 const { entry } = Astro.props;
 const { title, summary, pubDate, thumbnail, venue, host, type } = entry.data;
-const href = technicalUrl(entry.id);
+const href = technicalEntryUrl(entry);
 const excerpt = truncateExcerpt(summary, 200);
 const meta = getTechnicalMeta(entry);
 ---
