@@ -24,14 +24,14 @@ export const fiberWorkshop = {
 			href: `${base}/beginners-guide`,
 			pdf: `${base}/beginners-guide-to-ai.pdf`,
 			summary:
-				'What counts as AI, what a chatbot is doing when it answers, and how to decide what you’re comfortable sharing. Includes a short exercise with invented sales data.',
+				'What counts as AI, how a chatbot answers, and what you’re comfortable sharing. Includes a short sales exercise.',
 		},
 		crawlers: {
 			title: 'AI crawlers, search, and protecting creative work',
 			href: `${base}/ai-crawlers`,
 			pdf: `${base}/ai-crawlers-and-creative-work.pdf`,
 			summary:
-				'How to let AI search find your patterns while asking companies to leave them out of training, what robots.txt can and can’t do, and where to get help.',
+				'Staying findable in AI search while opting out of training, and what robots.txt can and can’t do.',
 		},
 	},
 } as const;

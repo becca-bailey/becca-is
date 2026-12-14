@@ -8,7 +8,7 @@ updated: 2026-12-14
 
 Can knitters find your sweater pattern through an AI search while you ask the same company to leave your work out of training? **Some providers let you make those choices separately.** Keeping the paid instructions private takes a separate step.
 
-Crawler names and provider policies change. The details below were checked on the date shown above.
+Crawler names and policies change. These details were checked on the date above.
 
 ## Distinguish the purpose from the collection process
 
