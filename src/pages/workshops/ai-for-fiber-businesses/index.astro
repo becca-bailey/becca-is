@@ -1,0 +1,128 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../../../layouts/Layout.astro';
+import Button from '../../../components/Button.astro';
+import RevealScript from '../../../components/RevealScript.astro';
+import YarnDivider from '../../../components/YarnDivider.astro';
+import headshot from '../../../assets/headshot-cropped.jpg';
+import { formatDate } from '@/lib/content';
+import { mailto, site } from '@/lib/site';
+import { fiberWorkshop } from '@/lib/workshops';
+
+const { title, subtitle, updated, guides, downloads } = fiberWorkshop;
+const guideList = [guides.beginners, guides.crawlers];
+---
+
+<Layout title={`${title} — Becca Bailey`} description={subtitle}>
+	<header class="max-w-prose">
+		<p class="mb-3 font-sans text-sm font-medium tracking-wide text-text-muted uppercase">Workshop</p>
+		<h1 class="mb-4 text-balance">{title}</h1>
+		<p class="font-sans text-lg font-medium leading-relaxed text-text md:text-xl">{subtitle}</p>
+		<p class="mt-3 font-sans text-sm text-text-muted">
+			Last updated <time datetime={updated.toISOString().slice(0, 10)}>{formatDate(updated)}</time>
+		</p>
+	</header>
+
+	<section class="reveal editorial-prose mt-8 space-y-4 text-text-muted" aria-label="About this workshop">
+		<p>
+			I’m a software engineer, a former teacher, and a knitter. I’ve spent more than a decade building
+			software and helping people make sense of it, and a lot longer than that making things by hand.
+		</p>
+		<p>
+			This workshop is for people who run fiber businesses: dyers, designers, spinners, shop owners and
+			teachers. You don’t need to have used an AI tool before, and you don’t need to decide whether you
+			like them. The goal is to understand what these tools are actually doing, so you can ask good
+			questions about them, decide where they might be useful, and decide where you’d rather draw the
+			line.
+		</p>
+		<p>
+			Everything here is free to read, print and share. No sign-up required.
+		</p>
+	</section>
+
+	<section class="reveal mt-12" aria-labelledby="guides-heading">
+		<h2 id="guides-heading" class="mb-6">Workshop guides</h2>
+		<ul class="grid list-none gap-6 p-0 sm:grid-cols-2">
+			{
+				guideList.map((guide) => (
+					<li class="flex flex-col rounded-md border border-border bg-surface-accent/15 p-6">
+						<h3 class="mb-3 text-xl md:text-2xl">
+							<a href={guide.href} class="text-text no-underline hover:underline">
+								{guide.title}
+							</a>
+						</h3>
+						<p class="mb-6 text-base text-text-muted">{guide.summary}</p>
+						<div class="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3">
+							<Button href={guide.href} size="sm">
+								Read online
+							</Button>
+							<a href={guide.pdf} class="font-sans text-sm">
+								Download PDF
+							</a>
+						</div>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<section class="reveal mt-12 max-w-prose" aria-labelledby="materials-heading">
+		<h2 id="materials-heading" class="mb-4">Workshop materials</h2>
+		<ul class="list-disc space-y-2 pl-6 text-text-muted">
+			<li>
+				<a href={downloads.salesData}>Sample sales data (CSV)</a>: the invented November sales from the
+				beginner’s guide, ready to open in a spreadsheet or paste into a chatbot.
+			</li>
+			{
+				guideList.map((guide) => (
+					<li>
+						<a href={guide.pdf}>{guide.title} (PDF)</a>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<YarnDivider />
+
+	<section
+		class="reveal grid gap-8 md:grid-cols-[minmax(0,1fr)_200px] md:items-start md:gap-10"
+		aria-labelledby="presenter-heading"
+	>
+		<div class="editorial-prose space-y-4 text-text-muted">
+			<h2 id="presenter-heading" class="text-text">About the presenter</h2>
+			<p>
+				Becca Bailey is a software engineer and engineering leader in Seattle. She taught music and art to
+				elementary students before moving into software, and has since maintained a widely used open source
+				data visualization library, led engineering teams, and spoken at conferences about building software
+				people can understand. She writes about work, creativity and technology in
+				<a href={site.newsletterUrl}>Performance Anxiety</a>, including research on what twenty years of
+				Ravelry says about independent knitting design.
+			</p>
+			<p>
+				<a href="/about">More about me</a> · <a href={site.newsletterUrl}>Subscribe to the newsletter</a>
+			</p>
+		</div>
+		<Image
+			src={headshot}
+			alt="Becca Bailey"
+			class="w-40 justify-self-start rounded-md object-cover shadow-soft md:w-full md:justify-self-end"
+			width={400}
+		/>
+	</section>
+
+	<section
+		id="contact"
+		class="reveal mt-12 rounded-md border border-border bg-surface-accent/30 p-8 shadow-soft"
+		aria-labelledby="invite-heading"
+	>
+		<h2 id="invite-heading" class="mb-3">Bring this workshop to your community</h2>
+		<p class="mb-6 max-w-prose text-text-muted">
+			Interested in bringing this workshop to your guild, festival, or creative business community? I’d
+			love to hear from you.
+		</p>
+		<Button href={mailto()}>Get in touch</Button>
+	</section>
+
+	<RevealScript />
+</Layout>

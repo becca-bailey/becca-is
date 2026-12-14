@@ -564,3 +564,26 @@ main:focus {
 		border-color: #ccc;
 	}
 }
+
+/* Workshop guides: tables and prompts readers copy into a chatbot */
+.workshop-prose table {
+	@apply my-6 block w-full overflow-x-auto border-collapse font-sans text-sm md:table md:text-base;
+}
+
+.workshop-prose th,
+.workshop-prose td {
+	@apply border border-border px-3 py-2 text-left align-top;
+}
+
+.workshop-prose th {
+	@apply bg-surface-accent/30 font-medium;
+}
+
+.workshop-prose td[align='right'],
+.workshop-prose th[align='right'] {
+	@apply text-right tabular-nums;
+}
+
+.workshop-prose blockquote {
+	@apply rounded-r-md bg-voice/10 py-3 pr-4 not-italic text-text;
+}

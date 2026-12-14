@@ -1,0 +1,53 @@
+---
+import Layout from './Layout.astro';
+import { formatDate } from '@/lib/content';
+import { fiberWorkshop } from '@/lib/workshops';
+
+/** Frontmatter of a workshop guide written as a Markdown page. */
+interface Props {
+	frontmatter: {
+		title: string;
+		description: string;
+		/** Path to the printable PDF of this guide. */
+		pdf: string;
+		/** ISO date the guide was last checked or changed. */
+		updated: string;
+	};
+}
+
+const { title, description, pdf, updated } = Astro.props.frontmatter;
+const updatedDate = new Date(updated);
+---
+
+<Layout title={`${title} — Becca Bailey`} description={description}>
+	<article class="max-w-prose">
+		<nav class="mb-6" aria-label="Breadcrumb">
+			<a
+				href={fiberWorkshop.href}
+				class="font-sans text-sm text-text no-underline underline-offset-4 transition-colors hover:text-text-hover hover:underline"
+			>
+				&larr; {fiberWorkshop.title}
+			</a>
+		</nav>
+
+		<header class="mb-8">
+			<h1 class="mb-3 text-balance">{title}</h1>
+			<p class="font-sans text-sm text-text-muted">
+				Becca Bailey · Last updated
+				<time datetime={updatedDate.toISOString().slice(0, 10)}>{formatDate(updatedDate)}</time>
+				·
+				<a href={pdf}>Printable PDF</a>
+			</p>
+		</header>
+
+		<div class="prose technical-prose workshop-prose">
+			<slot />
+		</div>
+
+		<p class="mt-12 border-t border-border pt-6 font-sans text-sm text-text-muted">
+			Part of the <a href={fiberWorkshop.href}
+				>{fiberWorkshop.title}</a
+			> workshop materials. Free to read, print and share.
+		</p>
+	</article>
+</Layout>
