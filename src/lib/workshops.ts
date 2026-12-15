@@ -6,7 +6,7 @@ export const fiberWorkshop = {
 	subtitle: 'An introduction to artificial intelligence for people who make things by hand.',
 	href: base,
 	/** Bump when any of the materials change. */
-	updated: new Date('2026-12-14'),
+	updated: new Date('2026-12-15'),
 	companion: {
 		title: 'Workshop companion',
 		href: `${base}/companion`,
