@@ -3,10 +3,14 @@ layout: ../../../layouts/WorkshopGuideLayout.astro
 title: "AI for Fiber Business Owners: Workshop companion"
 description: The complete companion to the AI for Fiber Business Owners workshop. Understanding AI, creative work and consent, protecting your patterns online, two hands-on examples and a decision worksheet.
 pdf: /workshops/ai-for-fiber-businesses/workshop-companion.pdf
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
-What’s one thing you wish you could do for your business if you had a little more time or technical help? Write it down. As you read, keep an eye out for the part you’d gladly hand off and the part you’d want to keep.
+**What do you want to keep human?**
+
+A conversation with the person who dyed your yarn is part of the pleasure of buying it. Which parts of your work feel like that to you?
+
+This guide explains what AI tools can do, where they make mistakes and what you might give up by using them. You may decide they have no place in your business. That’s a valid outcome.
 
 You can work through both examples on paper. You won’t need an AI account, a storefront or anyone’s private information.
 
@@ -15,7 +19,7 @@ You can work through both examples on paper. You won’t need an AI account, a s
 3. [Protecting your patterns online](#protecting-your-patterns-online)
 4. [Four ways to get help](#four-ways-to-get-help)
 5. [One afternoon and six undyed skeins](#one-afternoon-and-six-undyed-skeins)
-6. [A small Shopify change](#a-small-shopify-change)
+6. [Alder Dye Works on a phone](#alder-dye-works-on-a-phone)
 7. [Your decision worksheet](#your-decision-worksheet)
 8. [Further reading](#further-reading)
 
@@ -23,23 +27,17 @@ You can work through both examples on paper. You won’t need an AI account, a s
 
 ### What counts as AI?
 
-**Artificial intelligence (AI)** is a field of computer science concerned with tasks like recognizing patterns, making predictions and generating language. A few different kinds of software might offer to help you keep your shop stocked.
+**Artificial intelligence (AI)** is a broad field of computer science. When your phone turns your speech into a text message, it recognizes words. Ask it to write the message for you and you’re using **generative AI**. Generative tools can also produce images, music and video.
 
-| What you want | How it works |
-| --- | --- |
-| “Tell me when I’m down to five skeins.” | **Automation** follows a rule you set. A simple stock alert needs no AI. |
-| “Estimate how many skeins I’ll sell on Saturday.” | **Predictive AI** uses patterns in past data to estimate an outcome. |
-| “Explain last month’s sales in plain English.” | **Generative AI** produces new content. In this case it writes text. Other tools can generate images, audio or code. |
-
-One app can do all three. If you just need the alert, you may already have everything you need.
+A **model** learns patterns from examples during **training**. A **large language model (LLM)** is one kind of AI. It learns from large amounts of text and generates a reply by predicting what comes next, a word or part of a word at a time.
 
 ### What happens when I ask a chatbot a question?
 
-A **model** is a system that learns patterns from examples during a process called **training**. A **large language model**, or **LLM**, learns patterns in language. It generates a response by repeatedly predicting what small piece of text might come next.
+The **chatbot** is the app you talk to. Your message is a **prompt**. You can follow up in ordinary language. A language model can draft a reply, summarize a document, compare two versions or explain code.
 
-A **chatbot** is the app you have a conversation with. Your question or instruction is often called a **prompt**. Depending on the app and the access you give it, the chatbot may also use tools to search the web, read a spreadsheet or run calculations.
+Some apps can also interpret screenshots, search the web or run calculations on a spreadsheet. The tools available vary. A confident answer can contain an invented quotation or a guessed number. Look up the original passage or check the arithmetic yourself.
 
-A fluent answer can sound the same whether the numbers came from a calculation or a guess. Ask which records it used and check a result yourself.
+Training a model and using it are separate processes. Check whether the service saves your messages or uses them for future training before sharing private material.
 
 ### What’s an AI agent?
 
@@ -49,27 +47,29 @@ Decide where you want it to stop. You might be happy to review a draft and want 
 
 ## Creative work and consent
 
-### What am I comfortable sharing?
+### Who made this?
 
-A test knitter sends you a photo and a private note about how the shoulders fit. You’d like to compare feedback across sizes. Uploading all the notes to a chatbot would share them with another service. Even if you remove names, is that a use your testers agreed to?
+A customer asks what inspired a colorway. Would you use a chatbot to organize your dye notes? Would you ask it to write the story for your newsletter? What detail could only you tell them?
 
-You could start by asking for a blank feedback table with columns for size, fit issue and suggested adjustment. Then fill it in yourself without uploading anyone’s messages.
+You might also weigh the energy used by data centers, how people who label training data are paid, whether creators agreed to have their work used for training and whether customers can tell what you made yourself.
 
-The company behind an app may use another organization’s model. Before sharing unpublished patterns, customer information or business records, check who receives the material, how long they keep it and whether they can use it for training.
+### What did the test knitter agree to?
 
-### Where do I want to draw the line?
+A test knitter privately sends you a photo and a note. “Finally, a sweater that fits my shoulders!” Consider each use separately.
 
-You might welcome help organizing dye notes and still want to write the story of a colorway yourself. What would you want customers to know about how you made the yarn, the photos or the words you use to sell it?
+- May you share the photo or quote the note in your newsletter?
+- May you upload the photo to an AI service to make an ad?
+- May you send private feedback to a chatbot to summarize fit issues?
 
-Other questions matter too. Whose work went into training the model, and did they have a say? How were the people who labeled the data paid? How much energy do the data centers use? You can weigh those concerns alongside the time you spend checking and correcting an answer.
-
-**Pick one task you’d like help with.** What would a useful result look like? What would you have to share? How would you catch a mistake? Would a spreadsheet, a template or help from another person work just as well?
+Removing a name doesn’t tell you what the knitter agreed to. If you’re unsure, ask. You could also ask for a blank table with columns for size, fit issue and adjustment, then fill it in privately.
 
 ## Protecting your patterns online
 
-Now put yourself on the other side of that exchange. You’ve published a pattern. What would you like a service to do with your work?
+Imagine you designed the **Wooly Pullover**, a fictional seamless, top-down raglan in DK yarn with finished chest sizes from 32 to 64 inches. Could a knitter find those details and a purchase link in your public listing? Could they knit the sweater from that alone?
 
 Can knitters find your sweater pattern through an AI search while you ask the same company to leave your work out of training? **Some providers let you make those choices separately.** Keeping the paid instructions private takes a separate step.
+
+This section is also available as a standalone handout, [AI crawlers, search, and protecting creative work](/workshops/ai-for-fiber-businesses/ai-crawlers).
 
 ### Distinguish the purpose from the collection process
 
@@ -160,6 +160,8 @@ If you’re unsure where to start, ask your web host or shop platform this quest
 
 ## Four ways to get help
 
+Think of a task that takes more time than you’d like. How do you handle it today? Keep it in mind for the worksheet.
+
 | Task | Something you could ask | How to check the result |
 | --- | --- | --- |
 | Getting ready for a market | “Turn my notes into a packing list. Put anything you suggest adding in a separate column.” | Compare it with your notes. Did the card reader make it in? |
@@ -171,7 +173,7 @@ For a recurring task, consider keeping the checklist or spreadsheet you made. Yo
 
 ## One afternoon and six undyed skeins
 
-You dye three colors of the same $28 DK yarn. There’s time for one more batch before Saturday. What would you dye?
+You dye three colors of the same $28 DK yarn. There’s time for one batch of six skeins before Saturday. What would you dye?
 
 [Download the invented November sales data](/workshops/ai-for-fiber-businesses/november-sales.csv) to try the full exercise, or use the table below. The file has 32 rows. Each covers one product at one event or during one online week. Leave stitch markers out when counting skeins.
 
@@ -181,6 +183,7 @@ You dye three colors of the same $28 DK yarn. There’s time for one more batch 
 2. “I’m preparing for an in-person market. Does that change your answer?”
 3. “It’s a neighborhood craft fair. What would you dye?”
 4. “What information are you missing that might change your recommendation?”
+5. “I have 20 Fog and only two Moss on hand. I can dye six skeins of one color. What would you dye now?”
 
 ### Try it on paper
 
@@ -207,35 +210,58 @@ If you’d like to try a chatbot, paste in the table above along with this quest
 
 ### Check the answer against the file
 
+| Question | Answer |
+| --- | --- |
+| Which color sold the most skeins overall? | Moss, 90 |
+| At in-person markets? | Ember, 47 |
+| At neighborhood craft fairs? | Fog, 31 |
+| What should I dye for Saturday? | Probably Moss, if Ember is well stocked and no skeins are reserved. |
+
+**What did the owner know that the chatbot didn’t?** The file records past sales. Only the owner supplied today’s inventory.
+
 In a spreadsheet, group by **Product** and sum **Units**. Filter **Channel** to Market, then narrow **Format** to Craft fair. Fog sold 10 at Cedar Hall, 12 at Lake Street and 9 at Union Hall. It sold out early at the first two. The file can’t tell you how many customers would have bought more.
 
 What if “best” means bringing in the most money? Across all in-person events, Ember sold more skeins than Fog, but Fog earned $1,176 in net sales to Ember’s $1,148. You’d need costs to compare profit.
 
 Check the Cedar Hall Moss entry in row 3. Units count sales before returns. Discounts and refunds are dollar totals for the row. Net sales exclude tax and shipping. **7 × $28 − $28 discount − $28 refund = $140.** Enter `=D3*E3-F3-G3` in L3 and compare with H3. Subtracting the refund again from H3 would count it twice.
 
-## A small Shopify change
+## Alder Dye Works on a phone
 
-You’ve decided what to dye. Now you want visitors to notice “Find us at the Winter Wool Market on Saturday.” The words look cramped against the edges of the announcement bar.
+A customer wants two skeins of Fog. She can select the color, but part of “Add to bag” is off the screen on her phone. The page looks fine on your laptop.
 
-### Start with the smallest change
+### Reproduce the problem
 
-Save a screenshot of the current page and work in an unpublished theme copy. Look for a spacing setting. If you find one, try it before asking for code.
+Make a copy of <a href="/workshops/ai-for-fiber-businesses/Alder.html" download>Alder.html</a> called `practice.html`. Open the copy in a browser. Compare a wide window with a phone view 390 pixels wide. Can you see the quantity and the whole button without scrolling sideways?
 
-> I want more space above and below my market announcement. What do you need to know about my theme and the settings I can see? Ask before suggesting code. If code is necessary, explain where it goes, what it changes and how I can undo it.
+If you’re following on paper, imagine the right side of the button is cut off. What can you tell from that alone?
 
-Share only the relevant settings or a cropped screenshot. Leave out credentials, customer details and order information.
+### Ask for evidence
 
-### Practice reviewing a suggestion
+Crop out account and customer details before sharing a screenshot. Try asking:
 
-Suppose the suggestion is to change vertical padding from 4 to 16 pixels. Padding is the space inside the bar, between the words and the edge. That adds 12 pixels above and 12 below. If the text stays on one line, how far down will the product photo move?
+> At 390 pixels wide, part of ‘Add to bag’ is off the screen. On my laptop the whole button fits. What do you notice? What would you need to see to confirm the cause?
 
-Expect **24 pixels** if everything else stays the same. Preview a narrow phone screen and a wide desktop. Can you read the whole announcement, reach its link with Tab and open the right page with Enter? Check the photo below it too.
+Then share only the sample page or its code.
 
-Restore the original value and compare with your screenshot. If you like the change, apply it again and review before publishing. If the theme setting solved it, you’re done.
+> Show me the exact rule causing this and how to check it. Keep the quantity and button side by side. What’s the smallest change I can test and undo?
+
+### Check the explanation on paper
+
+CSS controls the page layout. The quantity field takes 112 pixels, the gap takes 12 and the button takes 280. That’s **404 pixels**. The page allows only 90% of 390 pixels, or **351 pixels**. How much space is left for the button after the field and gap? **227 pixels.**
+
+### Try one change
+
+In a plain text editor, find `.purchase` in the practice copy. Replace `grid-template-columns: 112px 280px;` with `grid-template-columns: 112px minmax(0, 1fr);`. The button can now fit the remaining space. Save and reload. To undo, make a fresh copy of the original.
+
+### Can the customer order?
+
+Choose Fog, set the quantity to 2 and add it to the bag. Look for **Fog × 2** and **$56**. Try 320 pixels and a laptop, too. Can you reach the button with Tab and activate it with Enter? Reload between tests to clear the bag. There’s no checkout.
+
+Prefer to ask for help? Send support the screen width, steps, cropped screenshot and what you expected to happen.
 
 ## Your decision worksheet
 
-Return to the task you wrote down at the beginning. Fill this out for one small experiment. The [printable PDF](/workshops/ai-for-fiber-businesses/workshop-companion.pdf) has room for your notes.
+Return to the task you chose in [“Four ways to get help.”](#four-ways-to-get-help) Would you try a small experiment or keep your current process? The [printable PDF](/workshops/ai-for-fiber-businesses/workshop-companion.pdf) has room for your notes.
 
 - What decision or task do I want help with?
 - How do I handle it now, and how long does it take?
@@ -254,6 +280,8 @@ Return to the task you wrote down at the beginning. Fill this out for one small 
 ### A little history
 
 Researchers introduced the [transformer architecture](https://research.google/pubs/attention-is-all-you-need/) in 2017. That design helped make today’s language models possible. OpenAI released the [full GPT-2 model](https://openai.com/index/gpt-2-1-5b-release/) in 2019, three years before [ChatGPT launched](https://openai.com/index/chatgpt/) in November 2022. Research organizations also develop models, including [Ai2’s OLMo](https://allenai.org/blog/olmo-open-language-model-87ccfc95f580/).
+
+For more on how a pattern can show up in AI search and what you can do about training crawlers, see the companion handout [AI crawlers, search, and protecting creative work](/workshops/ai-for-fiber-businesses/ai-crawlers).
 
 ### Publishing and discovery
 
