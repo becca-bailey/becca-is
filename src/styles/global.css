@@ -315,15 +315,6 @@ html.reveal-ready .reveal-stagger:not(.is-visible) > * {
 	@apply list-decimal;
 }
 
-.resume-prose ul,
-.resume-prose ol {
-	@apply list-outside pl-6;
-}
-
-.resume-prose li {
-	@apply pl-0.5;
-}
-
 .prose blockquote {
 	@apply border-l-2 border-voice pl-4 text-text-muted italic;
 }
@@ -567,10 +558,6 @@ main:focus {
 	main {
 		max-width: none;
 		padding: 0;
-	}
-
-	.resume-prose hr {
-		border-color: #ccc;
 	}
 }
 
