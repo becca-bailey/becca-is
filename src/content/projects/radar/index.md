@@ -5,6 +5,7 @@ description: >-
   to friends. No feed, no algorithm, no ads.
 category: technical
 medium: Side Project
+featuredImage: ./featured.png
 pubDate: 2026-11-07
 featured: true
 ---
@@ -17,6 +18,8 @@ Radar is a small app for saving what you read. It keeps a copy of the article so
 
 It's a solo side project and still a work in progress. For now, I'm the only one using it.
 
+![Radar's landing page, headed "Put it on your radar." It explains the app in three steps: Save a link with a note and Radar keeps the full text, Share it to a group that sees the link, your note and the name you picked, and Find what members shared this week, gathered into topics.](./landing.png)
+
 ## Little things I like about it
 
 - Once a day it brings back something I saved a while ago, along with my note, so I remember why I kept it.
@@ -26,7 +29,7 @@ It's a solo side project and still a work in progress. For now, I'm the only one
 
 ## Where it might go
 
-I might turn it into a perk for [Performance Anxiety](https://beccabailey.substack.com) subscribers. Readers would share what they've been reading, and I'd collect the best of it into a links post. For now it's mostly a place for me to try ideas.
+I might turn it into a perk for [Performance Anxiety](https://beccabailey.substack.com) subscribers. I've already set up a group for it. Readers would share what they've been reading, I'd browse it by topics like "AI ethics" and "the creator economy," and I'd collect the best of it into a links post. For now it's mostly a place for me to try ideas.
 
 ## How it's built
 
