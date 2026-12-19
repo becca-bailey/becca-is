@@ -1,13 +1,7 @@
 ---
 import NavLink from "./NavLink.astro";
-
-const navItems = [
-  {href: "/writing", label: "Essays"},
-  {href: "/speaking-and-writing", label: "Speaking & Technical Writing"},
-  {href: "/making-things", label: "Projects"},
-  {href: "/about", label: "About"},
-  {href: "/working", label: "Work With Me"},
-];
+import MainNav from "./MainNav";
+import {isNavGroup, navItems} from "@/lib/nav";
 ---
 
 <header class="static border-b border-border bg-background">
@@ -41,15 +35,9 @@ const navItems = [
       Becca Bailey
     </a>
 
-    <nav class="hidden items-center gap-6 md:flex" aria-label="Main navigation">
-      {
-        navItems.map((item) => (
-          <NavLink href={item.href} context="header">
-            {item.label}
-          </NavLink>
-        ))
-      }
-    </nav>
+    <div class="hidden md:flex">
+      <MainNav client:load pathname={Astro.url.pathname} />
+    </div>
 
     <button
       type="button"
@@ -112,11 +100,27 @@ const navItems = [
         </svg>
       </button>
       {
-        navItems.map((item) => (
-          <NavLink href={item.href} context="mobile" data-mobile-nav-link>
-            {item.label}
-          </NavLink>
-        ))
+        navItems.map((entry) =>
+          isNavGroup(entry) ? (
+            <div class="mt-2" role="group" aria-labelledby={`mobile-nav-${entry.label}`}>
+              <p
+                id={`mobile-nav-${entry.label}`}
+                class="px-3 pt-2 pb-1 font-sans text-xs font-semibold tracking-widest text-text-muted uppercase"
+              >
+                {entry.label}
+              </p>
+              {entry.items.map((item) => (
+                <NavLink href={item.href} context="mobile" class="pl-6" data-mobile-nav-link>
+                  {item.label}
+                </NavLink>
+              ))}
+            </div>
+          ) : (
+            <NavLink href={entry.href} context="mobile" data-mobile-nav-link>
+              {entry.label}
+            </NavLink>
+          ),
+        )
       }
     </nav>
   </div>
