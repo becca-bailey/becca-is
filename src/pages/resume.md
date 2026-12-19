@@ -37,7 +37,7 @@ My recent work includes worker advocacy tools and AI-assisted research. I'm inte
 ## Selected Projects
 
 - **[On Your Radar](/making-things/radar)** — Side project for saving what I read and sharing the best of it with friends, built with Astro, React and Supabase
-- **[Living Hive](/making-things/living-hive)** — AI-embedding hive visualization mapping workplace stories for worker advocacy
+- **[The Closing Window](/making-things/closing-window)** — Data study of 3,130 knitting and crochet designers on Ravelry, showing how finding an audience has changed; discussed in a [Culture Study interview](https://www.patreon.com/CultureStudy/posts/has-creator-171996428) with Anne Helen Petersen
 - **[Hive-ly](/making-things/hive-ly)** — Legal-tech platform supporting workers documenting workplace issues and connecting with attorneys
 - **[Open Weave](/making-things/open-weave)** — Size-inclusive styling service with accessibility as a core design principle
 - **[Data Visualization Fellowship](/making-things/data-visualization-victory-main-thread)** — Open-source research on chart performance with large datasets, built on Victory
@@ -103,6 +103,12 @@ _2011 – 2015_
 ---
 
 ## Speaking
+
+### [Has the Creator Window Closed?](https://www.patreon.com/CultureStudy/posts/has-creator-171996428)
+
+Culture Study
+
+An interview with Anne Helen Petersen about my research into how knitting and crochet designers find an audience.
 
 ### [Bouncing Back (But Not Back to Normal)](/speaking-and-writing/bouncing-back-devreach-2022)
 
