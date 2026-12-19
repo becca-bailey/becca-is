@@ -36,6 +36,7 @@ My recent work includes worker advocacy tools and AI-assisted research. I'm inte
 
 ## Selected Projects
 
+- **[On Your Radar](/making-things/radar)** — Open-source reading archive and link-sharing app for small groups, built solo with Astro, React and Supabase
 - **[Living Hive](/making-things/living-hive)** — AI-embedding hive visualization mapping workplace stories for worker advocacy
 - **[Hive-ly](/making-things/hive-ly)** — Legal-tech platform supporting workers documenting workplace issues and connecting with attorneys
 - **[Open Weave](/making-things/open-weave)** — Size-inclusive styling service with accessibility as a core design principle
