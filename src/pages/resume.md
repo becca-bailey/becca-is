@@ -36,7 +36,6 @@ My recent work includes worker advocacy tools and AI-assisted research. I'm inte
 
 ## Selected Projects
 
-- **[On Your Radar](/making-things/radar)** — Side project for saving what I read and sharing the best of it with friends, built with Astro, React and Supabase
 - **[The Closing Window](/making-things/closing-window)** — Data study of 3,130 knitting and crochet designers on Ravelry, showing how finding an audience has changed; discussed in a [Culture Study interview](https://www.patreon.com/CultureStudy/posts/has-creator-171996428) with Anne Helen Petersen
 - **[Hive-ly](/making-things/hive-ly)** — Legal-tech platform supporting workers documenting workplace issues and connecting with attorneys
 - **[Open Weave](/making-things/open-weave)** — Size-inclusive styling service with accessibility as a core design principle
