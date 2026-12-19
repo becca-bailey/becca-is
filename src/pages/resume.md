@@ -25,21 +25,18 @@ My recent work includes worker advocacy tools and AI-assisted research. I'm inte
 
 ## Highlights
 
-- React Conf speaker
+- Conference speaker at React Conf, DevReach, Fullstack JS London, and Reactathon
 - Open source maintainer for Victory, a React and D3 visualization library
 - Former engineering manager and startup CTO
-- Published technical writer
+- Technical writer and workshop teacher
 - Former K–12 educator
-- Accessibility and design systems advocate
 
 ---
 
 ## Selected Projects
 
 - **[The Closing Window](/making-things/closing-window)** — Data study of 3,130 knitting and crochet designers on Ravelry, showing how finding an audience has changed; discussed in a [Culture Study interview](https://www.patreon.com/CultureStudy/posts/has-creator-171996428) with Anne Helen Petersen
-- **[Hive-ly](/making-things/hive-ly)** — Legal-tech platform supporting workers documenting workplace issues and connecting with attorneys
-- **[Open Weave](/making-things/open-weave)** — Size-inclusive styling service with accessibility as a core design principle
-- **[Data Visualization Fellowship](/making-things/data-visualization-victory-main-thread)** — Open-source research on chart performance with large datasets, built on Victory
+- **[Data Visualization Fellowship](/making-things/data-visualization-victory-main-thread)** — Open-source research on chart performance with large datasets, built on Victory and written up as a two-part blog series
 - **Accessibility at scale** — Design systems and compliance tracking across a large product ecosystem; see [Design Systems for Data Visualization](/speaking-and-writing/design-systems-data-visualization-sds-2024)
 
 ---
@@ -77,7 +74,6 @@ _November 2019 – January 2023_
 - Managed and mentored teams of two to six engineers across multiple client engagements.
 - Maintained Victory, Formidable's open-source charting library built with React and D3.
 - Completed an open-source fellowship exploring data visualization performance with large datasets.
-- Worked with product and design teams to decide what to build and how to build it.
 - Worked on web performance and tools that made development easier for other engineers.
 
 ### Lead Software Crafter / Software Crafter
@@ -101,29 +97,61 @@ _2011 – 2015_
 
 ---
 
-## Speaking
+## Speaking & Teaching
+
+### [AI for Fiber Business Owners](/workshops/ai-for-fiber-businesses)
+
+Fiber Business Collective · 2026
+
+A workshop introducing small business owners to agentic AI, practical uses for AI tools, and how to protect their work from model training.
 
 ### [Has the Creator Window Closed?](https://www.patreon.com/CultureStudy/posts/has-creator-171996428)
 
-Culture Study
+Culture Study · 2026
 
 An interview with Anne Helen Petersen about my research into how knitting and crochet designers find an audience.
 
+### [Design Systems for Data Visualization](/speaking-and-writing/design-systems-data-visualization-sds-2024)
+
+Seattle Design Systems · 2024
+
+How to bring charts into a design system, using examples from Victory, visx, and Material Design.
+
 ### [Bouncing Back (But Not Back to Normal)](/speaking-and-writing/bouncing-back-devreach-2022)
 
-DevReach 2022
+DevReach · 2022
 
 A talk exploring resilience research, community support systems, and lessons from organizational recovery.
 
 ### [The State of React State](/speaking-and-writing/state-of-react-state-2019)
 
-React Conf 2019
+React Conf · 2019
 
 An overview of the React state management ecosystem and emerging patterns in frontend architecture.
+
+Also spoke at Fullstack JS London and Reactathon, and was a guest on React Podcast and React Round Up. [All talks and writing](/speaking-and-writing)
 
 ---
 
 ## Writing
+
+### [LLM-as-a-Judge in Practice](/speaking-and-writing/llm-as-a-judge-in-practice)
+
+LinkedIn · 2026
+
+What I learned checking an embedding-based score against a blind comparison judged by an LLM, and where the two disagreed.
+
+### [Data Visualizations and the Main Thread](/speaking-and-writing/data-viz-main-thread)
+
+Formidable Blog · 2021
+
+Lessons learned building performant data visualizations for the web. Followed by [Adventures with Victory and Canvas](/speaking-and-writing/adventures-victory-canvas).
+
+### [Calibrated Code Reviews](/speaking-and-writing/calibrated-code-reviews)
+
+Formidable Blog · 2020
+
+Reviewing code with intention: framing feedback as risk, asking calibrated questions, and building trust on a team.
 
 ### [Community Resilience Is Not a Wellness App](/writing/resilience-is-a-systems-problem)
 
@@ -131,46 +159,13 @@ Performance Anxiety
 
 Exploring resilience as a systems problem rather than an individual responsibility.
 
-### Stop Telling Women to Be More Confident. Start Hiring Them Instead.
-
-Performance Anxiety
-
-A reflection on confidence, hiring practices, and structural barriers in technology.
-
-### [Data Visualizations and the Main Thread: A (Sometimes) Love Story](/speaking-and-writing/data-viz-main-thread)
-
-Formidable Blog
-
-Lessons learned building performant data visualization systems for the web.
-
-### [Who Gets to Be the Hero?](/writing/who-gets-to-be-the-hero)
-
-Performance Anxiety
-
-On labor, recognition, and who gets credit for the work that holds systems together.
-
 ---
 
-## Community & Mentorship
+## Community, Mentorship & Open Source
 
+- Maintained [Victory](/making-things/data-visualization-victory-main-thread), Formidable's open-source charting library built with React and D3.
 - Mentored engineers through 8th Light's apprenticeship program, focusing on code review, teaching, and professional development.
 - Managed and mentored teams of two to six engineers at Formidable across multiple client engagements.
-- Former K–12 educator in music, art, and drama—experience that continues to shape how I explain complex systems and work with teams.
-- Conference speaker at React Conf, DevReach, Full Stack, and Reactathon.
-- Maintainer and contributor for [Victory](/making-things/data-visualization-victory-main-thread), an open-source charting library built with React and D3.
-- Available for speaking, developer education, technical writing, and selective consulting.
-
----
-
-## Open Source & Community
-
-### [Victory](/making-things/data-visualization-victory-main-thread)
-
-Maintainer and contributor for Victory, an open-source charting library built with React and D3.
-
-### [Open Source Fellowship](/making-things/data-visualization-victory-main-thread)
-
-Researched and prototyped approaches for improving data visualization performance with large datasets. Blog series: [Part 1](/speaking-and-writing/data-viz-main-thread) · [Part 2](/speaking-and-writing/adventures-victory-canvas)
 
 ---
 
